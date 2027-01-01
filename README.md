@@ -1,6 +1,15 @@
 # lifeinsR
 
-`lifeinsR` computes actuarial present values, net single and level annual premiums, and prospective mathematical reserves (Deckungskapital) for standard life insurance products in R.
+`lifeinsR` computes actuarial present values, net single and level annual premiums, and prospective mathematical reserves (Deckungskapital) for standard single-life insurance products in R.
+
+## Current Limitations
+
+`lifeinsR` (`0.1.0`) currently covers immediate, standard single-life contracts only. It does **not** yet include:
+
+* **Deferred annuities** (*aufgeschobene Renten*) or deferred insurance contracts
+* Expense loadings, profit margins, or gross premiums (net basis only)
+* Joint-life contracts, varying/increasing sums insured, or fractional (monthly/quarterly) payments
+* Mortality table loaders for sources other than Statistik Austria
 
 > **Scope:** Mortality table loading is currently hardcoded for **Statistik Austria** mortality table files (*Ausführliche Sterbetafel*, `.xlsx` / `.ods`).
 
