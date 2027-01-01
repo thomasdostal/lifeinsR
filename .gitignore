@@ -1,0 +1,14 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+Rplots.pdf
+Rplot*.pdf
+.DS_Store
+renv/library/
+
+.Rprofile
+renv/
+renv.lock

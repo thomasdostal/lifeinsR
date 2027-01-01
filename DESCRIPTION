@@ -1,0 +1,20 @@
+Package: lifeinsR
+Type: Package
+Title: Actuarial Premium and Reserve Calculations for Life Insurance
+Version: 0.1.0
+Author: Thomas Dostal
+Maintainer: Thomas Dostal <186169549+thomasdostal@users.noreply.github.com>
+Description: Description: Computes actuarial present values, net single and level annual
+    premiums, and prospective mathematical reserves for standard life
+    insurance products using mortality tables. Currently supports only
+    Statistik Austria mortality table files.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    graphics,
+    readxl,
+    readODS,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/roxygen2/version: 8.1.1
